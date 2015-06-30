@@ -1,4 +1,5 @@
-==Frotz: A Portable Z-Machine Interpreter==
+Frotz: A Portable Z-Machine Interpreter
+=======================================
 
 Frotz is an interpreter for Infocom games and other Z-machine games. It complies with standard 1.0 of Graham Nelson's specification. It was written by Stefan Jokisch in 1995-1997. It was ported to Unix by Galen Hazelwood. Currently the Unix port is being developed and maintained by David Griffith. The Unix port is also the canonical core version upon which all other ports are based.
 
@@ -8,11 +9,11 @@ Frotz is an interpreter for Infocom games and other Z-machine games. It complies
 * Config files.
 * User-configurable error-checking.
 * Optional dumb interface.
-* Default use of the Quetzal save file format. Command line option to use the old format.
 * Distributed under the GNU General Public License.
 * Packages available for all popular distributions of Linux and BSD. 
 
-==Credits==
+Credits
+=======
 
 This program started as a remake of Mark Howell's Zip, but has grown into a completely new interpreter with ports for lots of platforms. 
 
