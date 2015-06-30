@@ -3,7 +3,8 @@ Frotz: A Portable Z-Machine Interpreter
 
 Frotz is an interpreter for Infocom games and other Z-machine games. It complies with standard 1.0 of Graham Nelson's specification. It was written by Stefan Jokisch in 1995-1997. It was ported to Unix by Galen Hazelwood. Currently the Unix port is being developed and maintained by David Griffith. The Unix port is also the canonical core version upon which all other ports are based.
 
-* Compiles and runs without changes on most common flavors of Unix, both open source and not. This includes MacOS X. 
+* Compiles and runs without changes on most common flavors of Unix, both open source and not. This includes MacOS X.
+* Core code widely portable to lots of different platforms.
 * Plays all Z-code games including V6.
 * Old-style sound support through OSS driver.
 * Config files.
